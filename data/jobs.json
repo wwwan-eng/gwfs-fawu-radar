@@ -1,21 +1,21 @@
 {
   "source": "https://career.gdufs.edu.cn/web/Index/jobs-brief-list",
   "source_name": "广东外语外贸大学就业信息网｜招聘简讯",
-  "updated_at": "2026-12-30T07:00:22.452759+00:00",
+  "updated_at": "2026-12-30T15:03:00.085298+00:00",
   "count": 100,
   "legal_count": 0,
   "jobs": [
     {
-      "title": "12.12-13相约深圳！“百万英才汇南粤”海量优质岗位职等你来 2026/11/25 1673",
+      "title": "12.12-13相约深圳！“百万英才汇南粤”海量优质岗位职等你来 2026/11/25 1689",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VMUXSNR",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VMUXSNR"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VMUXSNR (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
-      "title": "河池市2026年招聘高层次急需紧缺人才（第三轮） 2026/11/10 2209",
+      "title": "河池市2026年招聘高层次急需紧缺人才（第三轮） 2026/11/10 2220",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VGUXSNP",
       "legal": false,
@@ -24,16 +24,16 @@
       "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VGUXSNP"
     },
     {
-      "title": "“才聚江西 智荟赣鄱”江西省2026年下半年产业链组团引才活动（广州站） 2026/11/04 2152",
+      "title": "“才聚江西 智荟赣鄱”江西省2026年下半年产业链组团引才活动（广州站） 2026/11/04 2162",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VSUXSNM",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VSUXSNM"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VSUXSNM (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
-      "title": "上商控股集团2027届校园招聘 上商控股集团校园招聘简章中国大宗商品供应链引领者【上商控股集团 】管培生计划一、关于我们上商控股集团，创始于198... 2026/12/25 437",
+      "title": "上商控股集团2027届校园招聘 上商控股集团校园招聘简章中国大宗商品供应链引领者【上商控股集团 】管培生计划一、关于我们上商控股集团，创始于198... 2026/12/25 460",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VMUXSNT",
       "legal": false,
@@ -42,16 +42,16 @@
       "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VMUXSNT"
     },
     {
-      "title": "富士康科技集团2027届“菁干班”校园招聘 鸿心闯士途富士康科技集团2027届“菁干班”校园招聘简章 v 集团简介富士康科技集团是全球最大的科技智造服务商，连... 2026/12/24 574",
+      "title": "富士康科技集团2027届“菁干班”校园招聘 鸿心闯士途富士康科技集团2027届“菁干班”校园招聘简章 v 集团简介富士康科技集团是全球最大的科技智造服务商，连... 2026/12/24 606",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VKUXSNT",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VKUXSNT"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VKUXSNT (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
-      "title": "江苏太平洋精锻科技股份有限公司2027校园招聘 江苏太平洋精锻科技股份有限公司2027人才招聘简章一、公司简介江苏太平洋精锻科技股份有限公司成立于1992年，公司... 2026/12/23 587",
+      "title": "江苏太平洋精锻科技股份有限公司2027校园招聘 江苏太平洋精锻科技股份有限公司2027人才招聘简章一、公司简介江苏太平洋精锻科技股份有限公司成立于1992年，公司... 2026/12/23 613",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VJUXSNT",
       "legal": false,
@@ -60,25 +60,25 @@
       "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VJUXSNT"
     },
     {
-      "title": "广州纽力物联科技有限公司2027校园招聘 物流管培生 核心方向：① 操作运营 （薪资5000-8000）② 物流销售 （薪资6000-10000 上不封顶）... 2026/12/21 576",
+      "title": "广州纽力物联科技有限公司2027校园招聘 物流管培生 核心方向：① 操作运营 （薪资5000-8000）② 物流销售 （薪资6000-10000 上不封顶）... 2026/12/21 590",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VGUXSNT",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VGUXSNT"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VGUXSNT (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
-      "title": "Theory思睿零售2027届校园招聘 自在摩登，思享未来 Live Modern Dream Forward 【公司介绍】https://www.the... 2026/12/18 808",
+      "title": "Theory思睿零售2027届校园招聘 自在摩登，思享未来 Live Modern Dream Forward 【公司介绍】https://www.the... 2026/12/18 828",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VSUXSNS",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VSUXSNS"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VSUXSNS (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
-      "title": "2027届朴朴校园招聘 2027届朴朴校园招聘简章 Ø 移动互联网购物平台Ø 品类丰富 SKU众多Ø 即时零售+前置仓Ø 全国超过400家... 2026/12/17 1080",
+      "title": "2027届朴朴校园招聘 2027届朴朴校园招聘简章 Ø 移动互联网购物平台Ø 品类丰富 SKU众多Ø 即时零售+前置仓Ø 全国超过400家... 2026/12/17 1106",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VRUXSNS",
       "legal": false,
@@ -87,13 +87,13 @@
       "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VRUXSNS"
     },
     {
-      "title": "新东方华南区2026研后补录专场校园招聘 新东方华南区2027秋季校园招聘简章 新东方华南区空中宣讲会：12.21 19:00-21:00 广外白云山校区线... 2026/12/14 1002",
+      "title": "新东方华南区2026研后补录专场校园招聘 新东方华南区2027秋季校园招聘简章 新东方华南区空中宣讲会：12.21 19:00-21:00 广外白云山校区线... 2026/12/14 1023",
       "date": "",
       "url": "https://career.gdufs.edu.cn/jobs-brief-detail?id=VPUXSNS",
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VPUXSNS"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VPUXSNS (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "title": "“百万英才汇南粤”东莞市2026年1月公开招聘事业编制教师广州专场公告 【“百万英才汇南粤”东莞市2026年1月公开招聘事业编制教师宣讲活动通知】 东莞市教育局2...",
@@ -111,7 +111,7 @@
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VKUXSKY"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VKUXSKY (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "title": "人保财险阳江市分公司2026统筹校园招聘 六险二金 金融央企 | 人保财险阳江市分公司2026统筹校园招聘简章 青春起跑，如获至保世...",
@@ -129,7 +129,7 @@
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VSUXSMS"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VSUXSMS (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "title": "潮宏基2027届秋季校园招聘 一、企业介绍广东潮宏基实业股份有限公司（股票代码：002345）创立于1996年，总部位于...",
@@ -138,7 +138,7 @@
       "legal": false,
       "score": 0,
       "hits": [],
-      "excerpt": "抓取失败：404 Client Error: Not Found for url: https://career.gdufs.edu.cn/jobs-brief-detail?id=VQUXSMR"
+      "excerpt": "抓取失败：HTTPSConnectionPool(host='career.gdufs.edu.cn', port=443): Max retries exceeded with url: /jobs-brief-detail?id=VQUXSMR (Caused by NewConnectionError(\"HTTPSConnection(host='career.gdufs.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
     },
     {
       "title": "齐鲁理工学院2026年校园招聘 齐鲁理工学院2026年诚聘海内外优秀人才一、学校简介齐鲁理工学院是一所经中华人民共和国教育部批准成立，以理工学科为... 2026/12/07 858",
